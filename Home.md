@@ -1,11 +1,12 @@
-# LINKS
+See [this blog post](http://blog.openingparliament.org/post/113803051548/using-open-legislative-data-to-map-bill) for a presentation of the `parlnet` project. Below are some further links on parliamentary informatics, open government data and official parliamentary data services in the countries covered by `parlnet`.
 
-> See [this blog post](http://blog.openingparliament.org/post/113803051548/using-open-legislative-data-to-map-bill) for a presentation of the `parlnet` project. Below are some further links on parliamentary informatics, open government data and official parliamentary data services in the countries covered by `parlnet`.
+# LINKS
 
 - [IPU-PARLINE](http://www.ipu.org/parline-e/parlinesearch.asp)
 - [Open Government Data](http://opengovernmentdata.org/)
 - [ParlGov](http://www.parlgov.org/)
-- [Parldata.eu](http://parldata.eu/
+- [Parldata.eu](http://parldata.eu/)
+- [Parliamentary informatics](https://en.wikipedia.org/wiki/Parliamentary_informatics)
 - [Poplus](http://poplus.org/about/)
   - [EveryPolitician](http://everypolitician.org/)
   - [Pombola](https://www.mysociety.org/projects/parliamentarymonitoring/pombola/)
