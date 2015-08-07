@@ -6,6 +6,7 @@ See [this blog post](http://blog.openingparliament.org/post/113803051548/using-o
 - [Open Government Data](http://opengovernmentdata.org/)
 - [ParlGov](http://www.parlgov.org/)
 - [Parldata.eu](http://parldata.eu/)
+- [ParlTrack](http://parltrack.euwiki.org/)
 - [Parliamentary informatics](https://en.wikipedia.org/wiki/Parliamentary_informatics)
 - [Poplus](http://poplus.org/about/)
   - [EveryPolitician](http://everypolitician.org/)
@@ -32,6 +33,7 @@ See [this blog post](http://blog.openingparliament.org/post/113803051548/using-o
 
 ## Finland
 
+- [Kansan Muisti](http://www.kansanmuisti.fi/)
 - [Louhos](https://louhos.github.io/)
 
 ## France
@@ -57,6 +59,10 @@ See [this blog post](http://blog.openingparliament.org/post/113803051548/using-o
 
 - [data.stortinget.no](http://data.stortinget.no/)
 - [Holder de ord](https://www.holderdeord.no/)
+
+## Portugal
+
+- [Demo.cratica.org](http://demo.cratica.org/)
 
 ## Sweden
 
