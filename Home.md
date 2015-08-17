@@ -1,6 +1,6 @@
-See [this blog post](http://blog.openingparliament.org/post/113803051548/using-open-legislative-data-to-map-bill) for a presentation of the `parlnet` project.
+Below are some links on parliamentary informatics, open government data and official parliamentary data services in the countries covered by `parlnet`.
 
-Below are some further links on parliamentary informatics, open government data and official parliamentary data services in the countries covered by `parlnet`. The [Opening Parliament blog](http://blog.openingparliament.org/) regularly posts on the topic of open parliamentary data.
+The [Opening Parliament blog](http://blog.openingparliament.org/) regularly posts on the topic of open parliamentary data: see [this blog post](http://blog.openingparliament.org/post/113803051548/using-open-legislative-data-to-map-bill) for a presentation of the `parlnet` project.
 
 # LINKS
 
