@@ -11,7 +11,7 @@ Checking whether the bills and sponsors intermediate datasets conform to [Karl B
   - [x] Use consistent phrases in your notes
   - [x] Be careful about extra spaces within cells
 * [x] __[Write dates as YYYY-MM-DD](http://kbroman.org/dataorg/pages/dates.html)__
-* [x] __[No empty cells](http://kbroman.org/dataorg/pages/no_empty_cells.html)
+* [x] __[No empty cells](http://kbroman.org/dataorg/pages/no_empty_cells.html)__
 * [x] __[Put just one thing in a cell](http://kbroman.org/dataorg/pages/one_thing_per_cell.html)__
 * [x] __[Make it a rectangle](http://kbroman.org/dataorg/pages/rectangle.html)__
 * [x] __[Create a data dictionary](http://kbroman.org/dataorg/pages/dictionary.html)__
