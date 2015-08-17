@@ -1,4 +1,6 @@
-Checking whether the bills and sponsors intermediate datasets conform to [Karl Broman's advice](http://kbroman.org/dataorg/) on organising spreadsheet data. Boxes are checked when the advice is fully applied. 
+Checking whether the bills and sponsors intermediate datasets conform to [Karl Broman's advice](http://kbroman.org/dataorg/) on organising spreadsheet data.
+
+Boxes are checked when the advice is fully applied. A few items are unchecked because each country uses its own names for bill and sponsor variables in the CSV datasets. Network attributes, however, are fully standardised.
 
 * __[Consistency](http://kbroman.org/dataorg/pages/consistency.html):__
   - [x] Use consistent codes for categorical variables
