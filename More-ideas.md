@@ -13,7 +13,3 @@
 - U.S. states ([requires API key](https://sunlightlabs.github.io/openstates-api/)):
   - bills: https://sunlightlabs.github.io/openstates-api/bills.html#bill-fields
   - legislators: https://sunlightlabs.github.io/openstates-api/legislators.html#legislator-fields
-
-Also, take a look at OCD constituency codes:
-- http://docs.opencivicdata.org/en/latest/proposals/0002.html
-- https://github.com/opencivicdata/ocd-division-ids
