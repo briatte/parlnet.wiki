@@ -7,7 +7,7 @@
   - bills: http://en.pokr.kr/bill/
   - sponsors: http://en.pokr.kr/person/
   - GitHub: https://github.com/teampopong/pokr.kr
-  - API: http://data.popong.com/ (includes batches)
+  - API: http://data.popong.com/ (includes batches; will require key)
   - "Data for R&D": https://github.com/teampopong/data-for-rnd
 
 ## South America
