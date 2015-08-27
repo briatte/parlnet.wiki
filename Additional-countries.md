@@ -3,7 +3,7 @@
 - [x] __Israel__
   - bills: https://oknesset.org/bill/
   - sponsors: https://oknesset.org/member/by/abc/
-- [ ] __South Korea__
+- [x] __South Korea__
   - bills: http://en.pokr.kr/bill/
   - sponsors: http://en.pokr.kr/person/
   - GitHub: https://github.com/teampopong/pokr.kr
