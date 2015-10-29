@@ -3,6 +3,7 @@
 - [x] __Israel__
   - bills: https://oknesset.org/bill/
   - sponsors: https://oknesset.org/member/by/abc/
+- [ ] __Japan__ (?)
 - [x] __South Korea__
   - bills: http://en.pokr.kr/bill/
   - sponsors: http://en.pokr.kr/person/
@@ -13,6 +14,7 @@
 ## South America
 
 - [ ] __Argentina__ (?)
+- [ ] __Brazil__
 - [ ] __Chile__
 - [x] __Colombia__
   - bills: http://www.congresovisible.org/proyectos-de-ley/
