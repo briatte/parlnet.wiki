@@ -14,9 +14,11 @@
 
 - [ ] __Argentina__ (?)
 - [ ] __Chile__
+- [x] __Colombia__
   - bills: http://www.congresovisible.org/proyectos-de-ley/
   - sponsors: http://www.congresovisible.org/congresistas/
-- [ ] __Colombia__ (?)
+
+All countries have the same issue: tons of parties, with no easy way to classify them into blocs (although Alemán and Calvo seem to have done so).
 
 ## North America
 
