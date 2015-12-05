@@ -30,7 +30,7 @@ Many countries have the same issue: tons of parties, with no easy way to classif
 
 - [ ] Canada
   - no cosponsorship (Westminster)
-- [ ] __Mexico__ (?)
+- [ ] __Mexico__ (bicameral)
 - [x] __U.S. Congress__
 - [ ] __U.S. states__ ([requires API key](https://sunlightlabs.github.io/openstates-api/)):
   - bills: https://sunlightlabs.github.io/openstates-api/bills.html#bill-fields
