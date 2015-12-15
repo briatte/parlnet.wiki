@@ -1,5 +1,4 @@
 - [[Additional countries]]
-- [[Scraper coverage]]
 - [[Data sources]]
 - [[Data organization]]
 - [[Possible improvements]]
